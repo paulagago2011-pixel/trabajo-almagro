@@ -1,0 +1,649 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202611261313056IXG0V</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261126131305REGHXQ</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Almagro</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>¿Alguna vez has oído hablar de Almagro, Castilla la Mancha? Si no lo has hecho, estoy segura de que cuando leas esta página, ¡Desearás visitarlo sin duda alguna! Un lugar lleno de misterios, y nuevas aventuras en las que adentrarte, ¡No dudes en aventurarte!</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796666691838</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>329d6dbd-3e7f-4605-b0fc-decc6220f040</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Información</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Información</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Información</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>329d6dbd-3e7f-4605-b0fc-decc6220f040</odePageId>
+      <odeBlockId>block-mwxhxpy8-6waqwrmni</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>329d6dbd-3e7f-4605-b0fc-decc6220f040</odePageId>
+          <odeBlockId>block-mwxhxpy8-6waqwrmni</odeBlockId>
+          <odeIdeviceId>idevice-1795694155422-r19mzikt6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Almagro es una de las localidades más bonitas y con mayor riqueza histórica y cultural de Castilla-La Mancha. Se encuentra en la provincia de Ciudad Real, en la comarca del Campo de Calatrava, y es especialmente conocida por su arquitectura histórica, su teatro clásico y su gastronomía manchega.</p>
+<p>Es un destino ideal para quienes disfrutan de la historia, los pueblos con encanto, la cultura y la buena comida.</p>
+<p></p>
+<p><img src="https://www.almagro.es/recursos/turismo/almagro/PlazaMayor/PlazaMayor01.jpg" width="567" height="378" alt="l" /></p>
+<p></p>
+<p>Almagro tiene una historia muy interesante que se remonta a la Edad Media.</p>
+<p>Su desarrollo estuvo muy ligado a la Orden de Calatrava, una importante orden militar medieval que tuvo una gran influencia en esta zona.</p>
+<p>Durante los siglos XVI y XVII vivió una época de gran prosperidad económica y cultural. La presencia de familias nobles y comerciantes enriquecidos favoreció la construcción de palacios, iglesias, conventos y edificios señoriales.</p>
+<p>Por eso, pasear por Almagro es como viajar varios siglos atrás.</p>
+<p></p>
+<p><img src="https://imagenes.elpais.com/resizer/v2/BV3QBLGYCFDY3E2YJUEWBL7MRU.jpg?auth=d439dd0c52274184476737447d7326be8fc2ba9648fea245c8af1796ff868457&amp;width=414" width="414" height="253" alt="l" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795694155422-r19mzikt6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Almagro es una de las localidades más bonitas y con mayor riqueza histórica y cultural de Castilla-La Mancha. Se encuentra en la provincia de Ciudad Real, en la comarca del Campo de Calatrava, y es especialmente conocida por su arquitectura histórica, su teatro clásico y su gastronomía manchega.</p>\n<p>Es un destino ideal para quienes disfrutan de la historia, los pueblos con encanto, la cultura y la buena comida.</p>\n<p></p>\n<p><img src=\"https://www.almagro.es/recursos/turismo/almagro/PlazaMayor/PlazaMayor01.jpg\" width=\"567\" height=\"378\" alt=\"l\" /></p>\n<p></p>\n<p>Almagro tiene una historia muy interesante que se remonta a la Edad Media.</p>\n<p>Su desarrollo estuvo muy ligado a la Orden de Calatrava, una importante orden militar medieval que tuvo una gran influencia en esta zona.</p>\n<p>Durante los siglos XVI y XVII vivió una época de gran prosperidad económica y cultural. La presencia de familias nobles y comerciantes enriquecidos favoreció la construcción de palacios, iglesias, conventos y edificios señoriales.</p>\n<p>Por eso, pasear por Almagro es como viajar varios siglos atrás.</p>\n<p></p>\n<p><img src=\"https://imagenes.elpais.com/resizer/v2/BV3QBLGYCFDY3E2YJUEWBL7MRU.jpg?auth=d439dd0c52274184476737447d7326be8fc2ba9648fea245c8af1796ff868457&amp;width=414\" width=\"414\" height=\"253\" alt=\"l\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxiaud5-ww2u8ulpg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Mejores visitas en Almagro</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Mejores visitas en Almagro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Almagro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Mejores visitas en Almagro</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxiaud5-ww2u8ulpg</odePageId>
+      <odeBlockId>block-mwxiayae-uj2dqvftd</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxiaud5-ww2u8ulpg</odePageId>
+          <odeBlockId>block-mwxiayae-uj2dqvftd</odeBlockId>
+          <odeIdeviceId>idevice-1795694772756-9vpxei5z5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><span style="text-decoration: underline;"><em><strong>Lugares que visitar</strong></em></span></h3>
+<p><strong>El Corral de Comedias de Almagro </strong></p>
+<p>Es uno de los monumentos teatrales más importantes de España y un auténtico tesoro del patrimonio cultural europeo.</p>
+<p>Está situado en plena Plaza Mayor de Almagro, en la provincia de Ciudad Real, y tiene una característica extraordinaria: conserva prácticamente intacta su estructura original del siglo XVII y continúa funcionando como teatro.</p>
+<p>Es una auténtica ventana al pasado, que permite conocer cómo disfrutaban del teatro los habitantes de hace casi 400 años.</p>
+<p></p>
+<p><img src="https://images.squarespace-cdn.com/content/v1/600b53d0d5ef08628d370b52/1623040420620-BH7HAPD5QO2DKCGUNTVU/corral-de-comedias.jpg" width="1366" height="893" alt="l" /></p>
+<p></p>
+<p>El Teatro Municipal de Almagro</p>
+<p>Es uno de los edificios culturales más importantes de Almagro. Se construyó en el siglo XIX y representa una etapa diferente de la historia teatral de la localidad.</p>
+<p>Mientras que el Corral de Comedias nos transporta al teatro popular del Siglo de Oro, el Teatro Municipal refleja la evolución del espectáculo y de la sociedad burguesa del siglo XIX.</p>
+<p>Es un edificio de gran interés histórico, arquitectónico y cultural.</p>
+<p><img src="https://www.festivaldealmagro.com/wp-content/uploads/2011/07/teatro-municipal-1.jpg" width="1366" height="911" alt="l" /></p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795694772756-9vpxei5z5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><span style=\"text-decoration: underline;\"><em><strong>Lugares que visitar</strong></em></span></h3>\n<p><strong>El Corral de Comedias de Almagro </strong></p>\n<p>Es uno de los monumentos teatrales más importantes de España y un auténtico tesoro del patrimonio cultural europeo.</p>\n<p>Está situado en plena Plaza Mayor de Almagro, en la provincia de Ciudad Real, y tiene una característica extraordinaria: conserva prácticamente intacta su estructura original del siglo XVII y continúa funcionando como teatro.</p>\n<p>Es una auténtica ventana al pasado, que permite conocer cómo disfrutaban del teatro los habitantes de hace casi 400 años.</p>\n<p></p>\n<p><img src=\"https://images.squarespace-cdn.com/content/v1/600b53d0d5ef08628d370b52/1623040420620-BH7HAPD5QO2DKCGUNTVU/corral-de-comedias.jpg\" width=\"1366\" height=\"893\" alt=\"l\" /></p>\n<p></p>\n<p>El Teatro Municipal de Almagro</p>\n<p>Es uno de los edificios culturales más importantes de Almagro. Se construyó en el siglo XIX y representa una etapa diferente de la historia teatral de la localidad.</p>\n<p>Mientras que el Corral de Comedias nos transporta al teatro popular del Siglo de Oro, el Teatro Municipal refleja la evolución del espectáculo y de la sociedad burguesa del siglo XIX.</p>\n<p>Es un edificio de gran interés histórico, arquitectónico y cultural.</p>\n<p><img src=\"https://www.festivaldealmagro.com/wp-content/uploads/2011/07/teatro-municipal-1.jpg\" width=\"1366\" height=\"911\" alt=\"l\" /></p>\n<p></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxipitc-ufgm87xp4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Deliciosas comidas en Almagro</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Deliciosas comidas en Almagro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Almagro 1.3</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Deliciosas comidas en Almagro</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxipitc-ufgm87xp4</odePageId>
+      <odeBlockId>block-mwxiplj5-c3065wx1k</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxipitc-ufgm87xp4</odePageId>
+          <odeBlockId>block-mwxiplj5-c3065wx1k</odeBlockId>
+          <odeIdeviceId>idevice-1795695456064-g3ehl33n0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><span style="text-decoration: underline;"><em><strong>Su magnífica comida</strong></em></span></h3>
+<p>Almagro, en Ciudad Real (Castilla-La Mancha), es un sitio estupendo para disfrutar de la gastronomía manchega. Tiene una cocina muy tradicional, con platos contundentes, productos de la tierra y recetas que merece la pena probar.</p>
+<p><strong>1. Berenjenas de Almagro</strong></p>
+<p>Es el producto más emblemático de la localidad. Son berenjenas aliñadas en vinagre, aceite, ajo, comino y pimentón. ¡Imprescindibles!</p>
+<p><img src="https://images.openai.com/static-rsc-4/Yh2rVxO9LNBLPT128uYR3nBdruVGm49aObewUYMFNjmEyI4MNXDhHccc0MsYR1UeUKsL72wZaDJKiindXYhLNknN3zki7Vv00bsKWlU_XaWOwXaLioGjhVdpdejvtPXFSsdqQ5tmQRDq_NXmvFAFBKmHzwOU4D1Y1MFoTAOFezAH6PYHOGfk34ED8GJad_-Y?purpose=fullsize" width="205" height="182" alt="l" /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795695456064-g3ehl33n0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><span style=\"text-decoration: underline;\"><em><strong>Su magnífica comida</strong></em></span></h3>\n<p>Almagro, en Ciudad Real (Castilla-La Mancha), es un sitio estupendo para disfrutar de la gastronomía manchega. Tiene una cocina muy tradicional, con platos contundentes, productos de la tierra y recetas que merece la pena probar.</p>\n<p><strong>1. Berenjenas de Almagro</strong></p>\n<p>Es el producto más emblemático de la localidad. Son berenjenas aliñadas en vinagre, aceite, ajo, comino y pimentón. ¡Imprescindibles!</p>\n<p><img src=\"https://images.openai.com/static-rsc-4/Yh2rVxO9LNBLPT128uYR3nBdruVGm49aObewUYMFNjmEyI4MNXDhHccc0MsYR1UeUKsL72wZaDJKiindXYhLNknN3zki7Vv00bsKWlU_XaWOwXaLioGjhVdpdejvtPXFSsdqQ5tmQRDq_NXmvFAFBKmHzwOU4D1Y1MFoTAOFezAH6PYHOGfk34ED8GJad_-Y?purpose=fullsize\" width=\"205\" height=\"182\" alt=\"l\" /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mwxipitc-ufgm87xp4</odePageId>
+          <odeBlockId>block-mwxiplj5-c3065wx1k</odeBlockId>
+          <odeIdeviceId>idevice-1795768541828-qibo6mw3j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><span style="text-decoration: underline;"><em><strong>Increíbles platos para disfrutar</strong></em></span></h3>
+<p>1. Migas manchegas</p>
+<p>Pan desmigado y cocinado con ajo, aceite, panceta y chorizo. A veces se acompañan de uvas o melón.</p>
+<p><img src="https://images.openai.com/static-rsc-4/Ei5qEfxZ3gvAL_j69oAbY37o2IFlIRnQ7n7xcMCq_1U4kbzvUg427SFYaEA1KhB92Z13TRpO_SdD8CUItdjrTBV3JMO_LIOFlccAQfvbS-gXCO1SHCoMSTXiKYUUaNsWFNYvob3DmxSTYwkzOmUqMVSugVTY85i6givXCrpOgm02AEEsScuGotGVCNO_b_g5?purpose=fullsize" width="192" height="168" alt="l" /></p>
+<p>2 . Berenjenas de Almagro</p>
+<p>El producto más famoso de la localidad. Son berenjenas pequeñas encurtidas con vinagre, ajo, comino, pimentón e hinojo. Tienen un sabor intenso y ligeramente avinagrado.</p>
+<p><img src="https://images.openai.com/static-rsc-4/uhYQNCHu5SHxFKv0I9xfNbNsF37I7R-1Xcym277J_jRenPom2SWg_kOFjcoc92dvvzTLEkdgg8msnJdp8NgcKOV3ZWvEyJvEe5ZOkBWAJdAohSQf5sCTxWGMdzufq2F5pLy5z0R8lTwwIgEQmvE1zv5YYrnW822yK7w7XeEFnSaq3QxByRw3jhm7x6AIAfoW?purpose=fullsize" width="196" height="147" alt="l" /></p>
+<p>3. Pisto manchego</p>
+<p>Un guiso de verduras, principalmente tomate, pimiento, calabacín y cebolla. Suele servirse con huevo frito.</p>
+<p><img src="https://images.openai.com/static-rsc-4/ntVPMsmVDdrjQFiU8eqq_z3Gv7WcnSsMvAjgO55-E8KoLO-QMv994JLC6dlXi9AEL5b0JP8XUgfbKmVSTwtgyb3ftZBQ5AFANW5hKKZ1mWOkUjgDN85BQkyAWH4RfE6TUnWV_ike-64PZf20MoYuvuzGA5vlA0oh5v-oETatDpdS-gBFOpzzlnG55sSFNs4J?purpose=fullsize" width="189" height="189" alt="l" /><br /></p>
+<p>Estos son algunos establecimientos que destacan por sus valoraciones y por su propuesta gastronómica.</p>
+<p> <img src="https://images.openai.com/static-rsc-4/AqGRtZ3d9_j7OZrbY2Gjmfaayq1rX-aoL-W-brfkPdXazxAUCM80ODVvuT3csMyeSgZoCTDfLE8r-NWORZA9fZzB8R-kChtOS5MqwpupS6185ClQdR7dezedse1gM4vhQqWcU23VYDIymby2NfZjijcGItnxTMiFTWHOs8Hp8sm5f_e0Wn9ogxoqdBRSIeoS?purpose=fullsize" width="203" height="152" alt="l" /><br /> <br /> <br />1. La Tabernilla</p>
+<p>4,3/51.131 reseñas<br />📍 Calle Bolaños, 3.</p>
+<p>Cocina manchega con un toque más actual. Buena opción para probar productos locales, tapas y torreznos.<br />Una opción interesante si buscas algo especial sin renunciar a la gastronomía local.</p>
+<p> <br /> <img src="https://images.openai.com/static-rsc-4/UUMZ4whmCpz_p1Wv92co_cqBSE5YvMSC4jNMHXgCyq8d_0FOrLDRBd4IZsHOdVoz2bGHxgW-VTZvu1zV68jraXYr43UU0Yxbou74wGnipybUW-3-gLeKjD0-Y08j0uYTa4Q9px8vr4NlkuiNPmISCG1l9PZMyROM-qG56QXtBiltNaMCQgQ40CWd84ryeJqM?purpose=fullsize" width="166" height="166" alt="l" /><br /> <br /> <br />2. La Parrilla de San Agustín</p>
+<p>4,4/5735 reseñas<br />📍 Calle San Agustín, 18.</p>
+<p>Destaca por sus carnes a la brasa y cocina tradicional. También es una buena opción para una comida manchega completa.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795768541828-qibo6mw3j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><span style=\"text-decoration: underline;\"><em><strong>Increíbles platos para disfrutar</strong></em></span></h3>\n<p>1. Migas manchegas</p>\n<p>Pan desmigado y cocinado con ajo, aceite, panceta y chorizo. A veces se acompañan de uvas o melón.</p>\n<p><img src=\"https://images.openai.com/static-rsc-4/Ei5qEfxZ3gvAL_j69oAbY37o2IFlIRnQ7n7xcMCq_1U4kbzvUg427SFYaEA1KhB92Z13TRpO_SdD8CUItdjrTBV3JMO_LIOFlccAQfvbS-gXCO1SHCoMSTXiKYUUaNsWFNYvob3DmxSTYwkzOmUqMVSugVTY85i6givXCrpOgm02AEEsScuGotGVCNO_b_g5?purpose=fullsize\" width=\"192\" height=\"168\" alt=\"l\" /></p>\n<p>2 . Berenjenas de Almagro</p>\n<p>El producto más famoso de la localidad. Son berenjenas pequeñas encurtidas con vinagre, ajo, comino, pimentón e hinojo. Tienen un sabor intenso y ligeramente avinagrado.</p>\n<p><img src=\"https://images.openai.com/static-rsc-4/uhYQNCHu5SHxFKv0I9xfNbNsF37I7R-1Xcym277J_jRenPom2SWg_kOFjcoc92dvvzTLEkdgg8msnJdp8NgcKOV3ZWvEyJvEe5ZOkBWAJdAohSQf5sCTxWGMdzufq2F5pLy5z0R8lTwwIgEQmvE1zv5YYrnW822yK7w7XeEFnSaq3QxByRw3jhm7x6AIAfoW?purpose=fullsize\" width=\"196\" height=\"147\" alt=\"l\" /></p>\n<p>3. Pisto manchego</p>\n<p>Un guiso de verduras, principalmente tomate, pimiento, calabacín y cebolla. Suele servirse con huevo frito.</p>\n<p><img src=\"https://images.openai.com/static-rsc-4/ntVPMsmVDdrjQFiU8eqq_z3Gv7WcnSsMvAjgO55-E8KoLO-QMv994JLC6dlXi9AEL5b0JP8XUgfbKmVSTwtgyb3ftZBQ5AFANW5hKKZ1mWOkUjgDN85BQkyAWH4RfE6TUnWV_ike-64PZf20MoYuvuzGA5vlA0oh5v-oETatDpdS-gBFOpzzlnG55sSFNs4J?purpose=fullsize\" width=\"189\" height=\"189\" alt=\"l\" /><br /></p>\n<p>Estos son algunos establecimientos que destacan por sus valoraciones y por su propuesta gastronómica.</p>\n<p> <img src=\"https://images.openai.com/static-rsc-4/AqGRtZ3d9_j7OZrbY2Gjmfaayq1rX-aoL-W-brfkPdXazxAUCM80ODVvuT3csMyeSgZoCTDfLE8r-NWORZA9fZzB8R-kChtOS5MqwpupS6185ClQdR7dezedse1gM4vhQqWcU23VYDIymby2NfZjijcGItnxTMiFTWHOs8Hp8sm5f_e0Wn9ogxoqdBRSIeoS?purpose=fullsize\" width=\"203\" height=\"152\" alt=\"l\" /><br /> <br /> <br />1. La Tabernilla</p>\n<p>4,3/51.131 reseñas<br />📍 Calle Bolaños, 3.</p>\n<p>Cocina manchega con un toque más actual. Buena opción para probar productos locales, tapas y torreznos.<br />Una opción interesante si buscas algo especial sin renunciar a la gastronomía local.</p>\n<p> <br /> <img src=\"https://images.openai.com/static-rsc-4/UUMZ4whmCpz_p1Wv92co_cqBSE5YvMSC4jNMHXgCyq8d_0FOrLDRBd4IZsHOdVoz2bGHxgW-VTZvu1zV68jraXYr43UU0Yxbou74wGnipybUW-3-gLeKjD0-Y08j0uYTa4Q9px8vr4NlkuiNPmISCG1l9PZMyROM-qG56QXtBiltNaMCQgQ40CWd84ryeJqM?purpose=fullsize\" width=\"166\" height=\"166\" alt=\"l\" /><br /> <br /> <br />2. La Parrilla de San Agustín</p>\n<p>4,4/5735 reseñas<br />📍 Calle San Agustín, 18.</p>\n<p>Destaca por sus carnes a la brasa y cocina tradicional. También es una buena opción para una comida manchega completa.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwyqn1v6-uunj7mw4c</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Hospedaje en Almagro</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Hospedaje en Almagro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Hospedaje</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Hospedaje en Almagro</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwyqn1v6-uunj7mw4c</odePageId>
+      <odeBlockId>block-mwyqn4yg-pahe1sdk7</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwyqn1v6-uunj7mw4c</odePageId>
+          <odeBlockId>block-mwyqn4yg-pahe1sdk7</odeBlockId>
+          <odeIdeviceId>idevice-1795769244375-xoqvzvxc2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><span style="text-decoration: underline;"><em><strong>Hostelería</strong></em></span></h3>
+<p>1. Hotel Rural Posada Los Caballeros</p>
+<p>4,7/5 · 84 reseñasPosada con encanto en una casa señorial del siglo XVI.<br />Desayunos caseros y atención muy personal.<br />En pleno casco histórico.<br />Mi recomendación si buscas una experiencia tradicional y acogedora.</p>
+<p><img src="https://images.openai.com/static-rsc-4/KQFU9QGsoYcvZFUOxIhdDhB38GDuh48N9bRz6F0nAAuyO8IjhN1nfk1SjcG-t74EQRZHJrUqN6SbCX_z17EDuwlhWiRuZGkoqPSUCMb6sBZI4ybn0Go0uLr56XTLYvMIKSrM5nc7VY9dau_ZMAH4XDKdHMIFEmj8KYrJdoxKxc8cPkN1NeNG8Ix-YIeo_Bi3?purpose=fullsize" width="258" height="187" alt="l" /></p>
+<p> 2. Retiro del Teatro</p>
+<p>4,8/5 · 218 reseñas Hotel boutique con decoración muy cuidada.<br />Ubicación céntrica.<br />Habitaciones y apartamentos.<br />Muy interesante si valoras el diseño, la comodidad y estar cerca de todo.</p>
+<p><img src="https://images.openai.com/static-rsc-4/qwWdbF0OlZ3KGydF3UChIoHPkm3f0VjX-WcFLJ3koHte4rcQrEM1Ezs8cktRSP6MWOJpxu4Ryx_Sb9xl2joMECDcnWMv65Xu6gfr1bxdCW1hDBjzIEap1AcpADhNdDEiz3ZzHsFUOnA7VF_YOVhE6eE4v5_I_N7p2p2Gyo461RnjQXiFWqyhoNtYJImcEAZQ?purpose=fullsize" width="285" height="214" alt="l" /><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795769244375-xoqvzvxc2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><span style=\"text-decoration: underline;\"><em><strong>Hostelería</strong></em></span></h3>\n<p>1. Hotel Rural Posada Los Caballeros</p>\n<p>4,7/5 · 84 reseñasPosada con encanto en una casa señorial del siglo XVI.<br />Desayunos caseros y atención muy personal.<br />En pleno casco histórico.<br />Mi recomendación si buscas una experiencia tradicional y acogedora.</p>\n<p><img src=\"https://images.openai.com/static-rsc-4/KQFU9QGsoYcvZFUOxIhdDhB38GDuh48N9bRz6F0nAAuyO8IjhN1nfk1SjcG-t74EQRZHJrUqN6SbCX_z17EDuwlhWiRuZGkoqPSUCMb6sBZI4ybn0Go0uLr56XTLYvMIKSrM5nc7VY9dau_ZMAH4XDKdHMIFEmj8KYrJdoxKxc8cPkN1NeNG8Ix-YIeo_Bi3?purpose=fullsize\" width=\"258\" height=\"187\" alt=\"l\" /></p>\n<p> 2. Retiro del Teatro</p>\n<p>4,8/5 · 218 reseñas Hotel boutique con decoración muy cuidada.<br />Ubicación céntrica.<br />Habitaciones y apartamentos.<br />Muy interesante si valoras el diseño, la comodidad y estar cerca de todo.</p>\n<p><img src=\"https://images.openai.com/static-rsc-4/qwWdbF0OlZ3KGydF3UChIoHPkm3f0VjX-WcFLJ3koHte4rcQrEM1Ezs8cktRSP6MWOJpxu4Ryx_Sb9xl2joMECDcnWMv65Xu6gfr1bxdCW1hDBjzIEap1AcpADhNdDEiz3ZzHsFUOnA7VF_YOVhE6eE4v5_I_N7p2p2Gyo461RnjQXiFWqyhoNtYJImcEAZQ?purpose=fullsize\" width=\"285\" height=\"214\" alt=\"l\" /><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx7htyhl-j5fjbavsd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Bares para disfrutar en Almagro</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Bares para disfrutar en Almagro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Bares para disfrutar en Almagro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx7htyhl-j5fjbavsd</odePageId>
+      <odeBlockId>block-mx7hu133-qnlvvnet4</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx7htyhl-j5fjbavsd</odePageId>
+          <odeBlockId>block-mx7hu133-qnlvvnet4</odeBlockId>
+          <odeIdeviceId>idevice-1796298644988-53l90nmh0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><span style="text-decoration: underline;"><em><strong> Bares para disfrutar</strong></em></span></h3>
+<p>Pub Tagomago Karaoke</p>
+<p>Para salir y divertirse; Valoración: 4,1/5 (267 reseñas).<br />Dirección: C. Ronda de Calatrava, 4.<br />Conocido por su karaoke.<br />Buena opción para grupos, música y copas.<br />Teléfono: 696 70 40 48.</p>
+<p><img src="https://images.openai.com/static-rsc-4/IHD5LklXlplUDOaFjjT33LRXxndaCAf6FXxR5VMdt8c8uoUXBBm_XL-SJB2R2PBoIoCk_lorg09ndNHApDu-RSj0-3ny_zgnau4omiL6X8doEdTKk0h33-LShyAD1tkqetHMH3zaGo2HHcplkcKtl3WpLvdKE7cstRcEPEzBfC-XmCZCDFJQXVdqQqrh14Z8?purpose=fullsize" width="239" height="159" alt="l" /></p>
+<p>La Comedia Café y Copas</p>
+<p>Mi primera recomendación; Valoración: 4,4/5<br />Dirección: C. Madre de Dios, 17.<br />Ambiente agradable, sofás, música y variedad de bebidas.<br />Buen sitio para tomar gin-tonics y charlar con amigos.<br />Teléfono: 684 13 75 50.</p>
+<p><img src="https://images.openai.com/static-rsc-4/yDlVbt7msFS_lW1ZMIs2l_SS0u5t1mYAuIR2xGDIJsGcCiA87-Z3O1Q5-Y1WFD4txF-ef4vwEPeKSQQNVbAoh-hZ2nEyPR_wq6RLAp6z2FZht8QJkSHEC0fWfdAN5zxGYAUwVVgPzTyw9UE6tW5oirNaPc-Jey30QCIR4_SNb35j4f-osMY2oVHGU2Qkrml7?purpose=fullsize" width="222" height="188" alt="l" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796298644988-53l90nmh0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><span style=\"text-decoration: underline;\"><em><strong> Bares para disfrutar</strong></em></span></h3>\n<p>Pub Tagomago Karaoke</p>\n<p>Para salir y divertirse; Valoración: 4,1/5 (267 reseñas).<br />Dirección: C. Ronda de Calatrava, 4.<br />Conocido por su karaoke.<br />Buena opción para grupos, música y copas.<br />Teléfono: 696 70 40 48.</p>\n<p><img src=\"https://images.openai.com/static-rsc-4/IHD5LklXlplUDOaFjjT33LRXxndaCAf6FXxR5VMdt8c8uoUXBBm_XL-SJB2R2PBoIoCk_lorg09ndNHApDu-RSj0-3ny_zgnau4omiL6X8doEdTKk0h33-LShyAD1tkqetHMH3zaGo2HHcplkcKtl3WpLvdKE7cstRcEPEzBfC-XmCZCDFJQXVdqQqrh14Z8?purpose=fullsize\" width=\"239\" height=\"159\" alt=\"l\" /></p>\n<p>La Comedia Café y Copas</p>\n<p>Mi primera recomendación; Valoración: 4,4/5<br />Dirección: C. Madre de Dios, 17.<br />Ambiente agradable, sofás, música y variedad de bebidas.<br />Buen sitio para tomar gin-tonics y charlar con amigos.<br />Teléfono: 684 13 75 50.</p>\n<p><img src=\"https://images.openai.com/static-rsc-4/yDlVbt7msFS_lW1ZMIs2l_SS0u5t1mYAuIR2xGDIJsGcCiA87-Z3O1Q5-Y1WFD4txF-ef4vwEPeKSQQNVbAoh-hZ2nEyPR_wq6RLAp6z2FZht8QJkSHEC0fWfdAN5zxGYAUwVVgPzTyw9UE6tW5oirNaPc-Jey30QCIR4_SNb35j4f-osMY2oVHGU2Qkrml7?purpose=fullsize\" width=\"222\" height=\"188\" alt=\"l\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
